@@ -6,5 +6,5 @@ jobs:
     steps:
       - name: sannu-practice
         run: |
-        echo "hello-world"
-        echo "Sandeep-Satya"
+          echo "hello-world"
+          echo "Sandeep-Satya"
