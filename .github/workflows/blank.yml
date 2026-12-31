@@ -1,0 +1,8 @@
+name: github practice
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: sannu-practice
+        run: echo "hello-world"
