@@ -9,14 +9,14 @@ jobs :
   test :
     runs-on: ubuntu-latest
     steps :
-     - name : test-name2
-       run : echo " job2"
+      - name : test-name2
+        run : echo " job2"
 
   deploy :
     runs-on: ubuntu-latest
     steps:
-     - name : deploy-3
-       run : echo :job3"
+      - name : deploy-3
+        run : echo :job3"
            
         
         
