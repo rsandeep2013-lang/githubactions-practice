@@ -5,4 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: sannu-practice
-        run: echo "hello-world"
+        run: |
+        echo "hello-world"
+        echo "Sandeep-Satya"
